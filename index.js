@@ -132,3 +132,16 @@ function sumNum(number1, number2) {
 console.log(sumNum(45, 100));
 
 // Question 12
+
+// Question 13
+function findLargest(numbers) {
+  let largest = numbers[0];
+  for (let r = 1; r < numbers.length; r++) {
+    if (numbers[r] > largest) {
+      largest = numbers[r];
+    }
+  }
+  return largest;
+}
+
+console.log(findLargest([10, 5, 20, 8, 15]));
